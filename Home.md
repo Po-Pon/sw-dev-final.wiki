@@ -32,3 +32,23 @@ Case 7: การค้นหาหลักสูตรปริญญาโท
 ## Project management tool
 
 * [Trello](https://trello.com/b/kK3x0cNy/finaldevtool62070134)
+
+## Techical
+### Frontend
+1. ออกแบบ UI เป็นการออกแบบหน้าตา UI ของการทำงานต่างๆ ที่เกี่ยวข้องกับ Feature การค้นหาหลักสูตรปริญญาโท
+2. ออกแบบ Business Logic เป็นการออกแบบตัว Frontend ให้ตอบสนองกับตัว Business ที่ต้องการจาก feature
+3. ทำการเขียนโค้ดเพื่อพัฒนาหน้า UI ต่างๆขึ้นมา โดยในส่วนนี้จะใช้ Vue.JS 
+4. ทำการทดสอบFrontend unit test, component test และ E2E test โดยทำในรูปแบบของ Automated test
+5. ทำการ build และ deploy project ส่วนของ Frontend โดยใช้ docker
+
+### Backend
+1. ทำการวิเคราะห์และเลือกฟีเจอร์ที่ต้องการจะทำ Feature การค้นหาหลักสูตรปริญญาโท
+2. ออกแบบ API Backend ห้ตอบสนองกับตัว Feature
+3. ทำการเขียนโค้ดเพื่อ API โดยในส่วนนี้จะใช้ Express.js
+4. ทำการทดสอบBackend unit test, component test และ E2E test โดยทำในรูปแบบของ Automated test
+5. ทำการ build และ deploy project ส่วนของ Backend โดยใช้ docker
+
+### Database
+1. ทำการออกแบบ Database ในรูปแบบของ NoSQL
+2. ทำการสร้าง Database ตามที่ได้ออกแบบ โดยใช้ MongoDB
+3. ทำการเชื่อมต่อ Database เข้ากับ Backend 
