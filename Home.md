@@ -55,7 +55,7 @@ Case 7: การค้นหาหลักสูตรปริญญาโท
 2. ทำการสร้าง Database ตามที่ได้ออกแบบ โดยใช้ MongoDB
 3. ทำการเชื่อมต่อ Database เข้ากับ Backend
 
-# sw-dev-final# วิธีการ run ผ่าน local
+# วิธีการ run ผ่าน local
 ## frontend
   1. ทำการ clone
   2. ทำการ cd ไปที่ ./frontend
