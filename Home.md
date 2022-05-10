@@ -29,6 +29,6 @@ Case 6: การค้นหาหลักสูตรปริญญาโท
 
 Case 7: การค้นหาหลักสูตรปริญญาโทนั้นจะไม่มีการแสดงผลเมื่อผู้ใช้ใส่ input ที่เป็นชื่อคำค้นหาเพิ่มเติม เป็นชื่อที่ไม่มีในฐานข้อมูล
 
-## Project ManageMent Tool
+## Project management tool
 
 * [Trello](https://trello.com/b/kK3x0cNy/finaldevtool62070134)
