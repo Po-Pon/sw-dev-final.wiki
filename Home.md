@@ -11,7 +11,9 @@
 ## UI Flow
 
 ## Acceptance test
-![](https://github.com/Po-Pon/sw-dev-final/blob/main/wiki/02.png)
+<p align="center">
+<a href="https://github.com/Po-Pon/sw-dev-final/blob/main/wiki/02.png?raw=true"><img src="https://github.com/Po-Pon/sw-dev-final/blob/main/wiki/02.png?raw=true" /></a>
+</p>
 
 Case 1: การค้นหาหลักสูตรปริญญาโทนั้นจะมีการแสดงผลก็ต่อเมื่อผู้ใช้ใส่ input ที่เป็นชื่อคณะ ที่มีในฐานข้อมูล
 Case 2: การค้นหาหลักสูตรปริญญาโทนั้นจะมีการแสดงผลก็ต่อเมื่อผู้ใช้ใส่ input ที่เป็นชื่อรอบรับสมัคร ที่มีในฐานข้อมูล
