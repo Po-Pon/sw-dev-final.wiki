@@ -1,1 +1,2 @@
-Welcome to the sw-dev-final wiki!
+# Features หลัก
+- [ค้นหาหลักสูตรของปริญญาโท]()
